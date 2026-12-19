@@ -18,17 +18,17 @@ An AI-powered career preparation platform that helps job seekers improve their e
   <img src="https://github.com/user-attachments/assets/c2a18388-f0e5-46dd-b17e-963656b9d4c7" width="95%" alt="PrepWise AI Dashboard" />
 </p>
 
-<p align="center>
+
   <img width="1632" height="855" alt="Screenshot 2026-12-19 174023" src="https://github.com/user-attachments/assets/97bbd96e-9a14-4a9a-ab45-e292b5f468e3" />
-</p>
 
-<p align="center">
-    <img width="1590" height="825" alt="Screenshot 2026-12-19 174133" src="https://github.com/user-attachments/assets/70f44680-6f0c-4517-9706-d546fbec0a25" />
-</p>
 
-<p align="center>
+
+  <img width="1590" height="825" alt="Screenshot 2026-12-19 174133" src="https://github.com/user-attachments/assets/70f44680-6f0c-4517-9706-d546fbec0a25" />
+
+
+
  <img width="1587" height="845" alt="Screenshot 2026-12-19 174039" src="https://github.com/user-attachments/assets/784066c6-eb70-4c90-8477-8c57523bb06e" />
-</p>
+
 
 ## ✨ Key Features
 
